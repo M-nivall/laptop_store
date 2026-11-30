@@ -47,7 +47,7 @@ const AboutUs = () => {
             <h3 className="text-2xl font-bold text-gray-800 mb-4">Contact Us</h3>
             <p className="text-gray-600">
               📍 Location: Nairobi, Kenya<br />
-              📞 Phone: +254 712 345 678<br />
+              📞 Phone: +254 724 222 478<br />
               📧 Email: info@laptopstore.co.ke
             </p>
           </div>
